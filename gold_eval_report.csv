@@ -1,0 +1,2 @@
+n_questions,faithfulness_mean,faithfulness_pass@1,citation_correctness_mean,citation_correctness_pass@1,notes
+100,1.0,1.0,1.0,1.0,Scores computed for gold answers only.
