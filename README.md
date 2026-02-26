@@ -12,16 +12,19 @@ only chatbot systems, while maintaining usability and interpretability.
 Data Sources and Data Collection Plan
 The chatbot will be built using publicly available, authoritative healthcare guideline documents,
 ensuring reliability and ethical compliance.
-Primary data sources include:
-• Guidelines published by the World Health Organization
-• Clinical guidance from the Centres for Disease Control and Prevention
+
+Primary data sources include:  
+• Guidelines published by the World Health Organization  
+• Clinical guidance from the Centres for Disease Control and Prevention  
 • Evidence-based care pathways from the National Institute for Health and Care
-Excellence
-• Supplementary explanations from NIH / MedlinePlus
+Excellence  
+• Supplementary explanations from NIH / MedlinePlus  
+
 Documents will be collected directly from official websites in PDF and HTML formats. Text will
 be extracted, cleaned, and segmented into overlapping chunks (200–500 tokens). Each chunk
 will be tagged with metadata such as source organization, guideline title, and section heading.
 No private or patient-level data will be used.
+
 Questions and Statistical Learning Methods
 1. Does retrieval-augmented learning reduce hallucinations compared to LLM-only chatbots?
 Baseline LLM vs RAG system comparison, error rate analysis, faithfulness scoring.
